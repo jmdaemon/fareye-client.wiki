@@ -1,1 +1,1 @@
-link:\\server\CodeStyle.asciidoc[Code Styling Guidelines]
+link:https://github.com/jmdaemon/bankapp-client/wiki/CodeStyle.asciidoc[Code Styling Guidelines]
