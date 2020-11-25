@@ -1,1 +1,0 @@
-link:https://github.com/jmdaemon/bankapp-client/wiki/CodeStyle.html[Code Styling Guidelines]
