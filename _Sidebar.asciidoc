@@ -1,1 +1,1 @@
-[CodeStyle.asciidoc] Code Styling Guidelines
+link:\\server\CodeStyle.asciidoc[Code Styling Guidelines]
